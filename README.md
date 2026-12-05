@@ -30,40 +30,12 @@ In spare time, occasionally reverse-engineers hardware (USB protocols for RGB co
 <sub>Updated automatically every day from public repositories.</sub>
 
 <!-- PROJECTS:START -->
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/droltr/windows-cli-context-menu"><b>windows-cli-context-menu</b></a><br>
-Per-user Windows Explorer context menu that opens AI CLIs (Antigravity, Claude Code, Codex), PowerShell 7, VS Code and Git Bash in the selected folder.<br>
-<sub>PowerShell · updated Dec 2026</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/droltr/Network_Test_Tool"><b>Network_Test_Tool</b></a><br>
-Network diagnostics for Windows, Linux and macOS: connection status, ping and trace, port scan, speed test, iPerf3, network health, Office apps (Microsoft 365, Teams, Zoom) and game connection checks.<br>
-<sub>Python · updated Nov 2026</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/droltr/coolerdash"><b>coolerdash</b></a><br>
-Plug-in for CoolerControl that extends the LCD functionality with additional features<br>
-<sub>fork of <a href="https://github.com/damachine/coolerdash">damachine/coolerdash</a> · updated Oct 2026</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/droltr/zalman-Alpha2-DS-LCD-Linux"><b>zalman-Alpha2-DS-LCD-Linux</b></a><br>
-Linux version of the Zalman OZ application for working with the display<br>
-<sub>Python · fork of <a href="https://github.com/bl3xand/zalman-Alpha2-DS-LCD-Linux">bl3xand/zalman-Alpha2-DS-LCD-Linux</a> · updated Oct 2026</sub>
-
-</td>
-</tr>
-</table>
+<p>
+<a href="https://github.com/droltr/windows-cli-context-menu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/windows-cli-context-menu-dark.svg" /><img alt="windows-cli-context-menu: Per-user Windows Explorer context menu that opens AI CLIs (Antigravity, Claude Code, Codex), PowerShell 7, VS Code and Git Bash in the selected folder." src="assets/cards/windows-cli-context-menu-light.svg" width="49%" /></picture></a>
+<a href="https://github.com/droltr/Network_Test_Tool"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Network_Test_Tool-dark.svg" /><img alt="Network_Test_Tool: Network diagnostics for Windows, Linux and macOS: connection status, ping and trace, port scan, speed test, iPerf3, network health, Office apps (Microsoft 365, Teams, Zoom) and game connection checks." src="assets/cards/Network_Test_Tool-light.svg" width="49%" /></picture></a>
+<a href="https://github.com/droltr/coolerdash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/coolerdash-dark.svg" /><img alt="coolerdash: Plug-in for CoolerControl that extends the LCD functionality with additional features" src="assets/cards/coolerdash-light.svg" width="49%" /></picture></a>
+<a href="https://github.com/droltr/zalman-Alpha2-DS-LCD-Linux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/zalman-Alpha2-DS-LCD-Linux-dark.svg" /><img alt="zalman-Alpha2-DS-LCD-Linux: Linux version of the Zalman OZ application for working with the display" src="assets/cards/zalman-Alpha2-DS-LCD-Linux-light.svg" width="49%" /></picture></a>
+</p>
 <!-- PROJECTS:END -->
 
 <picture>

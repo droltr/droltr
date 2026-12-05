@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="600" height="240" role="img" aria-label="windows-cli-context-menu: Per-user Windows Explorer context menu that opens AI CLIs (Antigravity, Claude Code, Codex), PowerShell 7, VS Code and Git Bash in the selected folder.">
+<title>windows-cli-context-menu: Per-user Windows Explorer context menu that opens AI CLIs (Antigravity, Claude Code, Codex), PowerShell 7, VS Code and Git Bash in the selected folder.</title>
+<rect width="600" height="240" fill="#0d1117"/>
+<rect x="3" y="3" width="594" height="234" fill="none" stroke="#f5f3ee" stroke-width="6"/>
+<rect x="6" y="6" width="134" height="228" fill="#d62718"/>
+<circle cx="73.0" cy="120.0" r="40.0" fill="#ffffff"/>
+<g font-family="Futura, 'Century Gothic', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif">
+<text x="168" y="66" font-size="27" font-weight="800" letter-spacing="-0.5" fill="#f5f3ee">windows-cli-context-menu</text>
+<text x="168" y="114" font-size="21" fill="#f5f3ee">Per-user Windows Explorer context</text><text x="168" y="142" font-size="21" fill="#f5f3ee">menu that opens AI CLIs</text><text x="168" y="170" font-size="21" fill="#f5f3ee">(Antigravity, Claude Code, Codex)…</text>
+<text x="168" y="214" font-size="17" font-weight="600" fill="#a8a8a8">PowerShell  /  Dec 2026</text>
+</g>
+</svg>
