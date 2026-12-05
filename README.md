@@ -8,9 +8,11 @@
   <img alt="About" src="assets/section-about-light.svg" width="100%" />
 </picture>
 
-Long-standing focus on **Proxmox VE**, **Fortinet**, **Linux hardening** and network diagnostics. These days most new projects are built together with **Claude Code**, bringing years of hands-on IT experience into an AI-assisted workflow.
+Systems and network administrator with years of hands-on work on **Proxmox VE** clusters, **Fortinet** firewalls and hardened Linux servers. I like infrastructure that is fast, locked down and easy to diagnose when something breaks, which is why I keep writing my own network test tools.
 
-In spare time, occasionally reverse-engineers hardware (USB protocols for RGB controllers and AIO LCD displays), mostly out of curiosity.
+At home the same habit turns to hardware. My desktop runs Linux (Bazzite), and when a device only ships with a Windows app, I capture its USB traffic and build the Linux side myself. That is how the Zalman ALPHA2 LCD and my board's RGB lighting ended up working under CoolerControl and OpenRGB.
+
+These days I build with **Claude Code**: I bring the field experience and the problem, and together we turn it into working tools, from network diagnostics to small Windows helpers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-toolbox-dark.svg" />
