@@ -8,11 +8,11 @@
   <img alt="About" src="assets/section-about-light.svg" width="100%" />
 </picture>
 
-Systems and network administrator with years of hands-on work on **Proxmox VE** clusters, **Fortinet** firewalls and hardened Linux servers. I like infrastructure that is fast, locked down and easy to diagnose when something breaks, which is why I keep writing my own network test tools.
+Systems and network administrator working with **Proxmox VE**, **Fortinet** firewalls and hardened Linux servers. Focused on infrastructure that is fast, locked down and easy to diagnose when something breaks, with a habit of writing custom network test tools along the way.
 
-At home the same habit turns to hardware. My desktop runs Linux (Bazzite), and when a device only ships with a Windows app, I capture its USB traffic and build the Linux side myself. That is how the Zalman ALPHA2 LCD and my board's RGB lighting ended up working under CoolerControl and OpenRGB.
+The same curiosity extends to hardware: when a device only ships with a Windows app, its USB protocol gets reverse-engineered and a Linux driver or plug-in follows, as with the Zalman ALPHA2 DS LCD under CoolerControl.
 
-These days I build with **Claude Code**: I bring the field experience and the problem, and together we turn it into working tools, from network diagnostics to small Windows helpers.
+New projects are built with **Claude Code**, pairing years of field experience with an AI-assisted workflow, from network diagnostics to small Windows helpers.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-toolbox-dark.svg" />
