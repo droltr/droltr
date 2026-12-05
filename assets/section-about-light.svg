@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="About">
+<title>About</title>
+<rect width="1200" height="96" fill="#ffffff"/>
+<circle cx="28.0" cy="42.0" r="28.0" fill="#d62718"/>
+<text x="84" y="62" font-family="Futura, 'Century Gothic', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1" fill="#111111">About</text>
+<rect x="0" y="84" width="1200" height="8" fill="#111111"/>
+</svg>
