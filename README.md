@@ -61,22 +61,6 @@ Linux version of the Zalman OZ application for working with the display<br>
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/droltr/fail2ban"><b>fail2ban</b></a><br>
-Daemon to ban hosts that cause multiple authentication errors<br>
-<sub>Python · fork of <a href="https://github.com/fail2ban/fail2ban">fail2ban/fail2ban</a> · updated Jan 2026</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/droltr/ProxmoxVE"><b>ProxmoxVE</b></a><br>
-Proxmox VE Helper-Scripts (Community Edition)<br>
-<sub>Shell · fork of <a href="https://github.com/community-scripts/ProxmoxVE">community-scripts/ProxmoxVE</a> · updated Jan 2026</sub>
-
-</td>
-</tr>
 </table>
 <!-- PROJECTS:END -->
 
