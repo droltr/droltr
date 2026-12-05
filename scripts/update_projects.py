@@ -21,6 +21,8 @@ README = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "README.
 MONTHS = 12          # how recent a repository must be to appear
 FEATURED = 6         # repositories shown as cards; the rest go in a compact list
 START, END = "<!-- PROJECTS:START -->", "<!-- PROJECTS:END -->"
+# Public repositories that should never be listed (names, case-insensitive)
+EXCLUDE = {"fail2ban", "proxmoxve"}
 
 
 def api(path):
@@ -53,7 +55,7 @@ def select(repos, now):
     for r in repos:
         if r.get("private") or r.get("archived") or r.get("disabled"):
             continue
-        if r["name"].lower() == OWNER.lower():
+        if r["name"].lower() == OWNER.lower() or r["name"].lower() in EXCLUDE:
             continue
         pushed = parse(r["pushed_at"])
         if pushed < cutoff:
