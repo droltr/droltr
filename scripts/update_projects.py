@@ -16,8 +16,12 @@ import re
 import sys
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bauhaus  # noqa: E402
+
 OWNER = os.environ.get("GITHUB_REPOSITORY_OWNER", "droltr")
 README = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "README.md")
+CARDS = os.path.join(bauhaus.ASSETS, "cards")
 MONTHS = 12          # how recent a repository must be to appear
 FEATURED = 6         # repositories shown as cards; the rest go in a compact list
 START, END = "<!-- PROJECTS:START -->", "<!-- PROJECTS:END -->"
@@ -84,14 +88,45 @@ def meta(r, parents):
     return " · ".join(bits)
 
 
-def card(r, parents):
-    desc = text(r.get("description")) or "<i>No description yet</i>"
+def plain_meta(r, parents):
+    bits = []
+    if r.get("language"):
+        bits.append(r["language"])
+    if r["name"] in parents:
+        bits.append("fork")
+    if r.get("stargazers_count"):
+        bits.append(f'★ {r["stargazers_count"]}')
+    bits.append(parse(r["pushed_at"]).strftime("%b %Y"))
+    return "  /  ".join(bits)
+
+
+def write_cards(featured, parents):
+    """Draw one Bauhaus SVG card per featured repo (light and dark) and drop stale ones."""
+    os.makedirs(CARDS, exist_ok=True)
+    wanted = set()
+    for i, r in enumerate(featured):
+        for t in bauhaus.THEMES:
+            name = f'{r["name"]}-{t}.svg'
+            wanted.add(name)
+            svg = bauhaus.card(t, i, r["name"], (r.get("description") or "").strip(), plain_meta(r, parents))
+            path = os.path.join(CARDS, name)
+            old = open(path, encoding="utf-8").read() if os.path.exists(path) else None
+            if old != svg:
+                with open(path, "w", encoding="utf-8") as f:
+                    f.write(svg)
+    for name in os.listdir(CARDS):
+        if name.endswith(".svg") and name not in wanted:
+            os.remove(os.path.join(CARDS, name))
+
+
+def card(r):
+    base = f'assets/cards/{text(r["name"])}'
+    alt = text(r["name"] + (": " + r["description"].strip() if r.get("description") else ""))
     return (
-        f'<td width="50%" valign="top">\n\n'
-        f'<a href="{text(r["html_url"])}"><b>{text(r["name"])}</b></a><br>\n'
-        f'{desc}<br>\n'
-        f'<sub>{meta(r, parents)}</sub>\n\n'
-        f'</td>'
+        f'<a href="{text(r["html_url"])}"><picture>'
+        f'<source media="(prefers-color-scheme: dark)" srcset="{base}-dark.svg" />'
+        f'<img alt="{alt}" src="{base}-light.svg" width="49%" />'
+        f'</picture></a>'
     )
 
 
@@ -99,13 +134,11 @@ def render(repos, parents):
     if not repos:
         return "<sub>No public projects updated recently.</sub>"
     featured, rest = repos[:FEATURED], repos[FEATURED:]
-    rows = []
+    write_cards(featured, parents)
+    out = ["<p>"]
     for i in range(0, len(featured), 2):
-        cells = [card(r, parents) for r in featured[i:i + 2]]
-        if len(cells) == 1:
-            cells.append('<td width="50%"></td>')
-        rows.append("<tr>\n" + "\n".join(cells) + "\n</tr>")
-    out = ["<table>", *rows, "</table>"]
+        out.append("\n".join(card(r) for r in featured[i:i + 2]))
+    out.append("</p>")
     if rest:
         out += ["", "<details>", f"<summary>More public projects ({len(rest)})</summary>", "", "<br>", ""]
         for r in rest:

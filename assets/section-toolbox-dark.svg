@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="Toolbox">
+<title>Toolbox</title>
+<rect width="1200" height="96" fill="#0d1117"/>
+<path d="M0 70L28.0 14L56 70Z" fill="#f2b705"/>
+<text x="84" y="62" font-family="Futura, 'Century Gothic', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1" fill="#f5f3ee">Toolbox</text>
+<rect x="0" y="84" width="1200" height="8" fill="#f5f3ee"/>
+</svg>
