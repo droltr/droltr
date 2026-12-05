@@ -1,10 +1,10 @@
 <p align="center">
-  <img alt="droltr: Networking, Virtualization, Systems Administration" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:58A6FF&height=180&section=header&text=droltr&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Networking%20%7C%20Virtualization%20%7C%20Systems%20Administration&descAlignY=58&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:58A6FF&height=180&section=header&text=droltr&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Networking%20%7C%20Virtualization%20%7C%20Systems%20Administration&descAlignY=58&descSize=18" width="100%"/>
 </p>
 
 <p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=droltr&style=flat-square&color=58A6FF&label=Profile+views" />
-  <img alt="GitHub followers" src="https://img.shields.io/github/followers/droltr?style=flat-square&color=58A6FF&label=Followers" />
+  <img src="https://komarev.com/ghpvc/?username=droltr&style=flat-square&color=58A6FF&label=Profile+views" />
+  <img src="https://img.shields.io/github/followers/droltr?style=flat-square&color=58A6FF&label=Followers" />
 </p>
 
 <br>
@@ -20,12 +20,12 @@ In spare time, occasionally reverse-engineers hardware — USB protocols for RGB
 ### Toolbox
 
 <p align="center">
-  <img alt="Python, TypeScript, React, Bash, PowerShell, Linux, Docker, Git" src="https://skillicons.dev/icons?i=py,ts,react,bash,powershell,linux,docker,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py,ts,react,bash,powershell,linux,docker,git&theme=dark" />
 </p>
 
 <p align="center">
-  <img alt="Proxmox VE" src="https://img.shields.io/badge/Proxmox_VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
-  <img alt="Fortinet" src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Proxmox_VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
 </p>
 
 <br>
@@ -113,5 +113,5 @@ A short, practical Git and GitHub reference guide
 <br>
 
 <p align="center">
-  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:58A6FF&height=100&section=footer&width=100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a5f,100:58A6FF&height=100&section=footer&width=100%"/>
 </p>
