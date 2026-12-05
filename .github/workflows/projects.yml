@@ -1,0 +1,43 @@
+name: Update project list
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch: {}
+  push:
+    branches:
+      - master
+    paths:
+      - README.md
+      - scripts/update_projects.py
+      - .github/workflows/projects.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-project-list
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rewrite the project section from public repositories
+        run: python3 scripts/update_projects.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if the list changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: refresh project list"
+          git push
